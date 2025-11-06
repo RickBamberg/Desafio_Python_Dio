@@ -1,4 +1,3 @@
-Com certeza! Aqui está um `README.md` completo para o seu programa, formatado em Markdown:
 
 ```markdown
 # Sistema Bancário Simplificado
